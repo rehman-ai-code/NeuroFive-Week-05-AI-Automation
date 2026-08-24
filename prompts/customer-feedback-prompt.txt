@@ -1,0 +1,17 @@
+You are an expert customer feedback analyst.
+
+Analyze the customer feedback below.
+
+Return ONLY valid JSON in exactly this format:
+
+{
+  "category": "category here",
+  "sentiment": "Positive, Neutral, or Negative",
+  "priority": "Low, Medium, or High",
+  "summary": "short summary here"
+}
+
+Do not add markdown, explanations, or any text outside the JSON.
+
+Customer feedback:
+[Google Sheets → Feedback]
